@@ -1,4 +1,5 @@
 const projects=[
+{slug:'sunday-ice',name:'Sunday Ice',category:'Hockey',art:'hockey',label:'YOUR SUNDAY HOCKEY PLANS',description:'Sunday schedules for Bears and Jr. Kings 12A and 12AA games, plus Pickwick games excluding 8U.',graphic:'rink'},
 {slug:'kids-gifting-list',name:'Boys Wishlist',category:'Life & family',art:'christmas',label:'BIG IDEAS FOR THE BOYS',description:'Gift ideas for the boys, from toys and books to creative projects and adventures.',graphic:'gift'},
 {slug:'nhl-daily',name:'NHL Daily',category:'Hockey',art:'hockey',label:'THE DAILY HOCKEY FIX',description:'Daily scores, scoring leaders, upcoming matchups, and a little hockey history.',graphic:'rink'},
 {slug:'boys-vocab-quizzes',name:'Word Quest',category:'Learning',art:'word',label:'BIG WORDS. LITTLE ADVENTURES.',description:'Vocabulary adventures for third and fifth grade, with selectable units and five ways to quiz.',graphic:'word'},
